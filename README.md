@@ -57,6 +57,6 @@ Uygulama kapatılıp açıldığında kayıtlı notlar otomatik olarak yüklenir
 
 ## Öğrenci Bilgileri
 
-- Ad Soyad: ADINIZ SOYADINIZ
-- Öğrenci Numarası: NUMARANIZ
+- Ad Soyad: CEMİLE AKAY
+- Öğrenci Numarası: 250541099
 - Ders: Nesne Tabanlı Programlama (YMH 219)
