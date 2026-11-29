@@ -1,152 +1,62 @@
-\# YMH219 - Not Defteri Uygulaması
+# YMH219 - Not Defteri Uygulaması
 
+## Projenin Amacı
 
+C# Windows Forms kullanılarak geliştirilen, notların kalıcı olarak saklanmasını sağlayan bir not defteri uygulamasıdır.
 
-\## Projenin Amacı
+## Kullanılan Teknolojiler
 
-
-
-Bu proje, Nesne Tabanlı Programlama (YMH 219) dersi
-
-kapsamında geliştirilmiş bir not defteri uygulamasıdır.
-
-
-
-Kullanıcıların not oluşturmasını, düzenlemesini, silmesini
-
-ve notlarını kalıcı olarak saklamasını sağlar.
-
-
-
-\## Kullanılan Teknolojiler
-
-
-
-\- C#
-
-\- .NET 10
-
-\- Windows Forms
-
-\- Visual Studio Community 2026
-
-\- System.IO
-
-\- System.Text.Json
-
-\- Git ve GitHub
-
-
+- C#
+- .NET 10
+- Windows Forms
+- Visual Studio Community 2026
+- System.IO
+- System.Text.Json
+- Git ve GitHub
 
 Harici NuGet paketi kullanılmamıştır.
 
+## Uygulamanın Özellikleri
 
+- Not ekleme, listeleme, düzenleme ve silme
+- JSON formatında veri saklama
+- Otomatik kaydetme ve yükleme
+- TXT dosyasına dışa aktarma
+- Oluşturulma ve düzenlenme tarihleri
+- Başlığa ve içeriğe göre arama
+- Try-catch ile hata yönetimi
+- Not sınıfı ve List koleksiyonu
 
-\## Uygulamanın Özellikleri
+## Kurulum ve Çalıştırma
 
+1. GitHub deposunu indirin.
+2. Çözüm dosyasını Visual Studio ile açın.
+3. .NET 10 SDK'nın kurulu olduğundan emin olun.
+4. F5 tuşuna basarak uygulamayı çalıştırın.
 
+## Veri Saklama
 
-\- Yeni not oluşturma
+Notlar JSON formatında yerel bilgisayarda saklanır.
+Uygulama kapatılıp açıldığında kayıtlı notlar otomatik olarak yüklenir.
 
-\- Notları listeleme
+## Ekran Görüntüleri
 
-\- Not düzenleme ve silme
+### Ana Ekran
 
-\- JSON formatında kalıcı kayıt
+![Ana Ekran](screenshots/01-ana-ekran.png)
 
-\- Uygulama açıldığında otomatik yükleme
+### TXT Dışa Aktarma
 
-\- TXT formatında dışa aktarma
+![TXT Aktarma](screenshots/02-txt-aktar.png)
 
-\- Oluşturulma ve düzenlenme tarihlerini gösterme
+## Bilinen Sınırlamalar
 
-\- Başlığa ve içeriğe göre arama
+- Yalnızca Windows işletim sisteminde çalışır.
+- Veriler yerel bilgisayarda saklanır.
+- Kategori ve etiket desteği bulunmamaktadır.
 
-\- Ekleme, düzenleme ve silme sonrası otomatik kayıt
+## Öğrenci Bilgileri
 
-\- Try-catch ile hata yönetimi
-
-\- Not sınıfı ve List koleksiyonu kullanımı
-
-
-
-\## Kurulum ve Çalıştırma
-
-
-
-1\. GitHub deposunu bilgisayarınıza indirin.
-
-2\. Çözüm dosyasını Visual Studio ile açın.
-
-3\. .NET 10 SDK'nın kurulu olduğundan emin olun.
-
-4\. F5 tuşuna basarak uygulamayı çalıştırın.
-
-
-
-\## Veri Saklama
-
-
-
-Notlar JSON serileştirme yöntemiyle notlar.json
-
-dosyasına kaydedilmektedir.
-
-
-
-Kayıt dosyası kullanıcının LocalApplicationData
-
-klasöründeki NotepadApp dizininde saklanmaktadır.
-
-
-
-Uygulama kapatılıp açılsa bile kaydedilen notlar korunur.
-
-
-
-\## Ekran Görüntüleri
-
-
-
-\### Ana Ekran
-
-
-
-!\[Ana Ekran](screenshots/01-ana-ekran.png)
-
-
-
-\### TXT Dışa Aktarma
-
-
-
-!\[TXT Dışa Aktarma](screenshots/02-txt-aktar.png)
-
-
-
-\## Bilinen Sınırlamalar ve Geliştirme Notları
-
-
-
-\- Uygulama Windows işletim sistemi için geliştirilmiştir.
-
-\- Veriler yerel bilgisayarda saklanmaktadır.
-
-\- Kategori ve etiket desteği bulunmamaktadır.
-
-\- İleride kategori ve zengin metin biçimlendirme
-
-&#x20; özellikleri eklenebilir.
-
-
-
-\## Öğrenci Bilgileri
-
-
-
-\- Ad Soyad: CEMİLE AKAY
-
-\- Öğrenci Numarası: 250541099
-
-\- Ders: Nesne Tabanlı Programlama (YMH 219)
-
+- Ad Soyad: ADINIZ SOYADINIZ
+- Öğrenci Numarası: NUMARANIZ
+- Ders: Nesne Tabanlı Programlama (YMH 219)
